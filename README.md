@@ -1,4 +1,4 @@
-# Christian Bermudez — Personal Cybersecurity Portfolio
+# Christian Bermudez - ca.berm.github.io
 
 Source code for my personal cybersecurity portfolio, covering my background, security engineering projects, and technical writing.
 
