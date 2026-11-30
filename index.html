@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10141b">
+  <meta name="theme-color" content="#f8fafc">
   <meta name="description" content="Christian Bermudez — cybersecurity operations, security engineering, projects, and technical writing.">
   <title>Christian Bermudez | Cybersecurity</title>
   <style>
-    :root{color-scheme:dark;--bg:#0e1218;--surface:#151b24;--line:#29323f;--text:#eff2f6;--muted:#a5b0be;--blue:#8cbaff;--max:1024px}
+    :root{color-scheme:light;--bg:#f8fafc;--surface:#ffffff;--line:#d7e0eb;--text:#16263b;--muted:#516078;--blue:#28578d;--max:1024px}
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.68 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-    body:before{content:"";position:absolute;inset:0 0 auto;height:500px;z-index:-1;background:radial-gradient(ellipse at 76% 0,rgba(70,112,177,.12),transparent 62%);pointer-events:none}
+    body:before{content:"";position:absolute;inset:0 0 auto;height:500px;z-index:-1;background:radial-gradient(ellipse at 76% 0,rgba(110,159,216,.09),transparent 62%);pointer-events:none}
     a{color:inherit;text-decoration:none}a:hover{color:var(--blue)}a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:5px;border-radius:3px}
     .wrap{width:min(calc(100% - 48px),var(--max));margin-inline:auto}
-    header{border-bottom:1px solid rgba(255,255,255,.07)}
+    header{border-bottom:1px solid var(--line)}
     .nav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:82px}
     .mark{font-size:1.13rem;font-weight:800;letter-spacing:-.045em}
     .mark span{color:var(--blue)}
@@ -21,29 +21,29 @@
     .eyebrow{color:var(--blue);font-weight:700;text-transform:uppercase;font-size:.74rem;letter-spacing:.2em;margin:0 0 18px}
     h1,h2,h3,p{margin-top:0}
     h1{font-size:clamp(2.9rem,6.4vw,5.25rem);line-height:1.09;letter-spacing:-.06em;margin-bottom:24px}
-    .hero-lead{max-width:700px;color:#c3cbd5;font-size:clamp(1.12rem,2.2vw,1.37rem);line-height:1.65}
+    .hero-lead{max-width:700px;color:#3b4d65;font-size:clamp(1.12rem,2.2vw,1.37rem);line-height:1.65}
     .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:31px}
     .btn{display:inline-flex;align-items:center;gap:11px;padding:12px 19px;border:1px solid var(--line);border-radius:8px;font-size:.93rem;font-weight:650;transition:background .2s,border-color .2s}
-    .btn.primary{background:#d7e6ff;color:#101824;border-color:#d7e6ff}.btn.primary:hover{background:white;color:#101824}
-    .btn.secondary{color:#e2e8f1}.btn.secondary:hover{background:var(--surface);border-color:#6a7990}
+    .btn.primary{background:#244a78;color:#ffffff;border-color:#244a78}.btn.primary:hover{background:#18395f;color:#ffffff}
+    .btn.secondary{color:#24436b}.btn.secondary:hover{background:var(--surface);border-color:#879ab2}
     section{padding:77px 0;border-top:1px solid var(--line);scroll-margin-top:25px}
     .section-head{display:flex;justify-content:space-between;align-items:baseline;gap:24px;margin-bottom:34px}
     .section-head h2{font-size:2rem;letter-spacing:-.04em;line-height:1.2;margin-bottom:0}
     .section-note{font-size:.88rem;color:var(--muted)}
     .about-grid{display:grid;grid-template-columns:1.4fr .85fr;gap:80px}
-    .copy{color:#c4cdd8;max-width:650px}.copy p:last-child{margin-bottom:0}
+    .copy{color:#3b4d65;max-width:650px}.copy p:last-child{margin-bottom:0}
     .details{border-left:1px solid var(--line);padding-left:28px}
-    .timeline{margin-top:38px;border-top:1px solid var(--line);padding-top:34px}.timeline h3,.credentials h3{font-size:1.12rem;letter-spacing:-.02em;margin:0 0 20px}.role{display:grid;grid-template-columns:170px 1fr;gap:30px;padding:21px 0;border-top:1px solid rgba(255,255,255,.09)}.role time,.role .when{color:var(--muted);font-size:.88rem}.role h4{margin:0 0 2px;font-size:1.05rem}.role .org{color:#b6c4d5;font-size:.91rem;margin:0 0 8px}.role p:last-child{color:#b5c0ce;margin-bottom:0;font-size:.91rem}.credentials{margin-top:32px;border-top:1px solid var(--line);padding-top:27px}.credential-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.credential{border:1px solid var(--line);border-radius:8px;padding:16px 18px}.credential strong{display:block;font-size:.93rem}.credential span{display:block;color:var(--muted);font-size:.81rem}.details dt{font-size:.76rem;color:var(--muted);letter-spacing:.13em;margin-bottom:5px}
+    .timeline{margin-top:38px;border-top:1px solid var(--line);padding-top:34px}.timeline h3,.credentials h3{font-size:1.12rem;letter-spacing:-.02em;margin:0 0 20px}.role{display:grid;grid-template-columns:170px 1fr;gap:30px;padding:21px 0;border-top:1px solid var(--line)}.role time,.role .when{color:var(--muted);font-size:.88rem}.role h4{margin:0 0 2px;font-size:1.05rem}.role .org{color:#40536c;font-size:.91rem;margin:0 0 8px}.role p:last-child{color:#425670;margin-bottom:0;font-size:.91rem}.credentials{margin-top:32px;border-top:1px solid var(--line);padding-top:27px}.credential-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.credential{border:1px solid var(--line);border-radius:8px;padding:16px 18px}.credential strong{display:block;font-size:.93rem}.credential span{display:block;color:var(--muted);font-size:.81rem}.details dt{font-size:.76rem;color:var(--muted);letter-spacing:.13em;margin-bottom:5px}
     .details dd{margin:0 0 24px;font-weight:550}.details dd:last-child{margin-bottom:0}
-    .project-card{display:grid;grid-template-columns:1.3fr .7fr;gap:42px;align-items:start;background:linear-gradient(135deg,#192332,#151b24);padding:36px;border:1px solid #344152;border-radius:14px}
-    .status{display:inline-flex;align-items:center;gap:8px;color:#c0d5f3;font-size:.77rem;font-weight:650;letter-spacing:.06em;text-transform:uppercase;margin-bottom:17px}
-    .status:before{content:"";width:7px;height:7px;background:#7ec2a5;border-radius:50%}
+    .project-card{display:grid;grid-template-columns:1.3fr .7fr;gap:42px;align-items:start;background:linear-gradient(135deg,#edf4fb,#ffffff);padding:36px;border:1px solid #c9d9e9;border-radius:14px}
+    .status{display:inline-flex;align-items:center;gap:8px;color:#215e50;font-size:.77rem;font-weight:650;letter-spacing:.06em;text-transform:uppercase;margin-bottom:17px}
+    .status:before{content:"";width:7px;height:7px;background:#32846c;border-radius:50%}
     .project-card h3{font-size:1.6rem;letter-spacing:-.04em;margin-bottom:12px}
-    .project-card p{color:#c2cdd9;margin-bottom:23px}
+    .project-card p{color:#3b4d65;margin-bottom:23px}
     .project-links{display:flex;flex-wrap:wrap;gap:8px 20px}
-    .text-link{color:#a8cdff;font-weight:700;font-size:.92rem}.text-link:hover{color:white}
+    .text-link{color:#28578d;font-weight:700;font-size:.92rem}.text-link:hover{color:#18395f;text-decoration:underline}
     .tags{display:flex;flex-wrap:wrap;gap:8px;align-content:start;padding-top:32px}
-    .tag{border:1px solid #3b4859;border-radius:5px;color:#c1cedd;padding:5px 10px;font-size:.79rem}
+    .tag{border:1px solid #c8d8e9;border-radius:5px;color:#3d526d;padding:5px 10px;font-size:.79rem}
     .writing-item{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;padding:25px 0;border-top:1px solid var(--line)}
     .writing-item:last-child{border-bottom:1px solid var(--line)}
     .writing-item h3{font-size:1.13rem;font-weight:650;margin:0 0 4px;letter-spacing:-.02em}
@@ -52,15 +52,14 @@
     .foot{display:flex;justify-content:space-between;gap:20px;align-items:center;padding:45px 0;color:var(--muted);font-size:.86rem}
     .foot-links{display:flex;gap:24px;flex-wrap:wrap}
     @media(max-width:690px){.role,.credential-grid{grid-template-columns:1fr}.role{gap:7px}.wrap{width:min(calc(100% - 36px),var(--max))}.nav{min-height:72px;align-items:flex-start;padding:23px 0;flex-direction:column;gap:14px}nav{gap:23px;flex-wrap:wrap}.hero{padding:75px 0 77px}section{padding:57px 0}.about-grid,.project-card{grid-template-columns:1fr;gap:25px}.details{border-left:0;border-top:1px solid var(--line);padding:22px 0 0}.project-card{padding:25px}.tags{padding:0}.section-head{display:block}.section-note{display:block;margin-top:8px}.foot{align-items:flex-start;flex-direction:column}}
-    .training-section{margin-top:34px;padding-top:29px;border-top:1px solid var(--line)}.training-head h4{font-size:1.05rem;margin:0 0 4px;letter-spacing:-.02em}.training-head p{color:var(--muted);font-size:.9rem;margin:0 0 19px}.training-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.training-card{display:flex;flex-direction:column;gap:12px;border:1px solid #364559;border-radius:11px;background:linear-gradient(155deg,#182332,#151b24);padding:22px;min-height:245px;transition:border-color .2s,transform .2s,background .2s}.training-card:hover{border-color:#8cbaff;background:#1c293a;transform:translateY(-2px)}.training-card-top{display:flex;justify-content:space-between;align-items:center}.course-code{font-size:.77rem;font-weight:800;color:#a8cdff;letter-spacing:.11em}.course-arrow{color:#a8cdff;font-size:1.1rem}.training-card strong{font-size:1rem;line-height:1.4;letter-spacing:-.01em}.course-description{font-size:.88rem;line-height:1.6;color:#b9c6d6;flex:1}.course-link{font-size:.83rem;font-weight:700;color:#a8cdff}.training-card:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
-    .career-list{list-style:none;padding:0;margin:0 0 0 6px;border-left:1px solid #41536a}.career-list li{position:relative;display:grid;grid-template-columns:172px 1fr;gap:20px;padding:0 0 27px 25px}.career-list li:last-child{padding-bottom:0}.career-list li:before{content:"";position:absolute;left:-5px;top:8px;width:9px;height:9px;border-radius:50%;background:#95bfff;box-shadow:0 0 0 4px var(--bg)}.career-list .period{color:var(--muted);font-size:.84rem;white-space:nowrap}.career-list strong,.career-list div span{display:block}.career-list strong{font-size:.96rem;font-weight:650;line-height:1.4}.career-list div span{color:#d0dbea;font-size:.9rem;margin-top:4px}.career-list div small{display:block;margin-top:5px;color:#94a7be;font-size:.81rem;line-height:1.5}.education-line{margin:0 0 22px}.education-line strong,.education-line span{display:block}.education-line span{color:var(--muted);font-size:.91rem}.cert-pills{display:flex;flex-wrap:wrap;gap:10px}.cert-pills span{border:1px solid #354459;border-radius:6px;padding:8px 12px;font-size:.87rem;color:#d0deef}
+    .training-section{margin-top:34px;padding-top:29px;border-top:1px solid var(--line)}.training-head h4{font-size:1.05rem;margin:0 0 4px;letter-spacing:-.02em}.training-head p{color:var(--muted);font-size:.9rem;margin:0 0 19px}.training-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.training-card{display:flex;flex-direction:column;gap:12px;border:1px solid #c9d9e9;border-radius:11px;background:linear-gradient(155deg,#f0f5fa,#ffffff);padding:22px;min-height:245px;transition:border-color .2s,transform .2s,background .2s}.training-card:hover{border-color:#28578d;background:#e6effa;transform:translateY(-2px)}.training-card-top{display:flex;justify-content:space-between;align-items:center}.course-code{font-size:.77rem;font-weight:800;color:#28578d;letter-spacing:.11em}.course-arrow{color:#28578d;font-size:1.1rem}.training-card strong{font-size:1rem;line-height:1.4;letter-spacing:-.01em}.course-description{font-size:.88rem;line-height:1.6;color:#435671;flex:1}.course-link{font-size:.83rem;font-weight:700;color:#28578d}.training-card:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+    .career-list{list-style:none;padding:0;margin:0 0 0 6px;border-left:1px solid #b6c9de}.career-list li{position:relative;display:grid;grid-template-columns:172px 1fr;gap:20px;padding:0 0 27px 25px}.career-list li:last-child{padding-bottom:0}.career-list li:before{content:"";position:absolute;left:-5px;top:8px;width:9px;height:9px;border-radius:50%;background:#527bad;box-shadow:0 0 0 4px var(--bg)}.career-list .period{color:var(--muted);font-size:.84rem;white-space:nowrap}.career-list strong,.career-list div span{display:block}.career-list strong{font-size:.96rem;font-weight:650;line-height:1.4}.career-list div span{color:#344961;font-size:.9rem;margin-top:4px}.career-list div small{display:block;margin-top:5px;color:#516078;font-size:.81rem;line-height:1.5}.education-line{margin:0 0 22px}.education-line strong,.education-line span{display:block}.education-line span{color:var(--muted);font-size:.91rem}.cert-pills{display:flex;flex-wrap:wrap;gap:10px}.cert-pills span{border:1px solid #cedbea;border-radius:6px;padding:8px 12px;font-size:.87rem;color:#334a67}
     @media(max-width:690px){.training-grid{grid-template-columns:1fr}.training-card{min-height:0}.career-list li{grid-template-columns:1fr;gap:2px;padding-bottom:23px}.career-list .period{white-space:normal}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.training-card{transition:none}.training-card:hover{transform:none}}
     .career-list .org-name,.education-line .org-name,.training-head .org-name{display:flex;align-items:center;gap:10px}
     .education-line .org-name{margin-top:6px}
     .training-head .org-name{margin-bottom:8px}
-    .org-logo{display:block;flex:none;width:88px;height:34px;padding:5px 7px;object-fit:contain;background:#151b24;border-radius:5px}
-    .org-logo-light{background:#f4f6fa}
+    .org-logo{display:block;flex:none;width:88px;height:34px;padding:5px 7px;object-fit:contain}
   </style>
 </head>
 <body>
@@ -117,22 +116,22 @@
         <div class="timeline">
           <h3>Career Timeline</h3>
           <ol class="career-list">
-            <li><span class="period">Oct 2026 — Present</span><div><strong>Security Analyst, Cybersecurity Operations</strong><span class="org-name"><img class="org-logo org-logo-light" src="assets/logos/skechers.png" alt="" width="88" height="34" loading="lazy" decoding="async">Skechers</span><small>Global Comfort Technology Brand · Incident response and threat detection</small></div></li>
+            <li><span class="period">Oct 2026 — Present</span><div><strong>Security Analyst, Cybersecurity Operations</strong><span class="org-name"><img class="org-logo" src="assets/logos/skechers.png" alt="" width="88" height="34" loading="lazy" decoding="async">Skechers</span><small>Global Comfort Technology Brand · Incident response and threat detection</small></div></li>
             <li><span class="period">Feb 2025 — Oct 2026</span><div><strong>Security Operations Engineer</strong><span class="org-name"><img class="org-logo" src="assets/logos/sungrow.svg" alt="" width="88" height="34" loading="lazy" decoding="async">Sungrow Americas</span><small>Global Renewable Energy Manufacturer · SIEM engineering, security operations, and automation</small></div></li>
             <li><span class="period">Aug 2024 — Feb 2025</span><div><strong>IT Security Analyst</strong><span class="org-name"><img class="org-logo" src="assets/logos/sungrow.svg" alt="" width="88" height="34" loading="lazy" decoding="async">Sungrow Americas</span><small>Global Renewable Energy Manufacturer · Security monitoring and infrastructure</small></div></li>
-            <li><span class="period">Jun 2024 — Aug 2024</span><div><strong>Information Security Intern</strong><span class="org-name"><img class="org-logo org-logo-light" src="assets/logos/first-american.png" alt="" width="88" height="34" loading="lazy" decoding="async">First American</span><small>Financial and Title Services · Security operations and threat analysis</small></div></li>
+            <li><span class="period">Jun 2024 — Aug 2024</span><div><strong>Information Security Intern</strong><span class="org-name"><img class="org-logo" src="assets/logos/first-american.png" alt="" width="88" height="34" loading="lazy" decoding="async">First American</span><small>Financial and Title Services · Security operations and threat analysis</small></div></li>
             <li><span class="period">May 2023 — Apr 2024</span><div><strong>Cybersecurity Intern</strong><span class="org-name"><img class="org-logo" src="assets/logos/attack-research.png" alt="" width="88" height="34" loading="lazy" decoding="async">Attack Research</span><small>Security Consulting · Assessment and testing</small></div></li>
           </ol>
         </div>
         <div class="credentials">
           <h3>Education & Certifications</h3>
-          <p class="education-line"><strong>Bachelor of Science in Management Information Systems</strong><span class="org-name"><img class="org-logo org-logo-light" src="assets/logos/csulb.png" alt="" width="88" height="34" loading="lazy" decoding="async">California State University, Long Beach · May 2026</span></p>
+          <p class="education-line"><strong>Bachelor of Science in Management Information Systems</strong><span class="org-name"><img class="org-logo" src="assets/logos/csulb.png" alt="" width="88" height="34" loading="lazy" decoding="async">California State University, Long Beach · May 2026</span></p>
           <div class="cert-pills" aria-label="Certifications">
             <span>GIAC GDSA</span><span>CompTIA CySA+</span><span>CompTIA Security+</span><span>ISC2 CC</span><span>Microsoft AZ-900</span>
           </div>
           <div class="training-section">
             <div class="training-head">
-              <h4 class="org-name"><img class="org-logo org-logo-light" src="assets/logos/sans.png" alt="" width="88" height="34" loading="lazy" decoding="async">Completed SANS Training</h4>
+              <h4 class="org-name"><img class="org-logo" src="assets/logos/sans.png" alt="" width="88" height="34" loading="lazy" decoding="async">Completed SANS Training</h4>
               <p>Hands-on, six-day courses focused on security operations and engineering.</p>
             </div>
             <div class="training-grid">
