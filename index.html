@@ -51,10 +51,10 @@
     .foot{display:flex;justify-content:space-between;gap:20px;align-items:center;padding:45px 0;color:var(--muted);font-size:.86rem}
     .foot-links{display:flex;gap:24px}
     @media(max-width:690px){.role,.credential-grid{grid-template-columns:1fr}.role{gap:7px}.wrap{width:min(calc(100% - 36px),var(--max))}.nav{min-height:72px;align-items:flex-start;padding:23px 0;flex-direction:column;gap:14px}nav{gap:23px;flex-wrap:wrap}.hero{padding:75px 0 77px}section{padding:57px 0}.about-grid,.project-card{grid-template-columns:1fr;gap:25px}.details{border-left:0;border-top:1px solid var(--line);padding:22px 0 0}.project-card{padding:25px}.tags{padding:0}.section-head{display:block}.section-note{display:block;margin-top:8px}.foot{align-items:flex-start;flex-direction:column}}
-    .training-heading{margin:28px 0 10px;font-size:.96rem}.training-list{margin:0;padding-left:20px;color:#c4cdd8;font-size:.91rem}.training-list li{margin:7px 0}.training-list a{color:#a8cdff;text-decoration:underline;text-decoration-color:#4d627e;text-underline-offset:3px}
+    .training-section{margin-top:34px;padding-top:29px;border-top:1px solid var(--line)}.training-head h4{font-size:1.05rem;margin:0 0 4px;letter-spacing:-.02em}.training-head p{color:var(--muted);font-size:.9rem;margin:0 0 19px}.training-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.training-card{display:flex;flex-direction:column;gap:12px;border:1px solid #364559;border-radius:11px;background:linear-gradient(155deg,#182332,#151b24);padding:22px;min-height:245px;transition:border-color .2s,transform .2s,background .2s}.training-card:hover{border-color:#8cbaff;background:#1c293a;transform:translateY(-2px)}.training-card-top{display:flex;justify-content:space-between;align-items:center}.course-code{font-size:.77rem;font-weight:800;color:#a8cdff;letter-spacing:.11em}.course-arrow{color:#a8cdff;font-size:1.1rem}.training-card strong{font-size:1rem;line-height:1.4;letter-spacing:-.01em}.course-description{font-size:.88rem;line-height:1.6;color:#b9c6d6;flex:1}.course-link{font-size:.83rem;font-weight:700;color:#a8cdff}.training-card:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
     .career-list{list-style:none;padding:0;margin:0 0 0 6px;border-left:1px solid #41536a}.career-list li{position:relative;display:grid;grid-template-columns:172px 1fr;gap:20px;padding:0 0 27px 25px}.career-list li:last-child{padding-bottom:0}.career-list li:before{content:"";position:absolute;left:-5px;top:8px;width:9px;height:9px;border-radius:50%;background:#95bfff;box-shadow:0 0 0 4px var(--bg)}.career-list .period{color:var(--muted);font-size:.84rem;white-space:nowrap}.career-list strong,.career-list div span{display:block}.career-list strong{font-size:.96rem;font-weight:650;line-height:1.4}.career-list div span{color:#adbdd1;font-size:.88rem;margin-top:4px}.education-line{margin:0 0 22px}.education-line strong,.education-line span{display:block}.education-line span{color:var(--muted);font-size:.91rem}.cert-pills{display:flex;flex-wrap:wrap;gap:10px}.cert-pills span{border:1px solid #354459;border-radius:6px;padding:8px 12px;font-size:.87rem;color:#d0deef}
-    @media(max-width:690px){.career-list li{grid-template-columns:1fr;gap:2px;padding-bottom:23px}.career-list .period{white-space:normal}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+    @media(max-width:690px){.training-grid{grid-template-columns:1fr}.training-card{min-height:0}.career-list li{grid-template-columns:1fr;gap:2px;padding-bottom:23px}.career-list .period{white-space:normal}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.training-card{transition:none}.training-card:hover{transform:none}}
   </style>
 </head>
 <body>
@@ -81,7 +81,7 @@
         </div>
       </div>
       <section id="about" aria-labelledby="about-heading">
-        <div class="section-head"><h2 id="about-heading">About me</h2></div>
+        <div class="section-head"><h2 id="about-heading">About Me</h2></div>
         <div class="about-grid">
           <div class="copy">
             <p>I work in cybersecurity operations, with experience across incident response, SIEM engineering, and security infrastructure. I enjoy solving problems, improving detection and response, and understanding how systems fit together.</p>
@@ -93,7 +93,7 @@
           </dl>
         </div>
         <div class="timeline">
-          <h3>Career timeline</h3>
+          <h3>Career Timeline</h3>
           <ol class="career-list">
             <li><span class="period">Oct 2026 — Present</span><div><strong>Security Analyst, Cybersecurity Operations</strong><span>Skechers</span></div></li>
             <li><span class="period">Feb 2025 — Oct 2026</span><div><strong>Security Operations Engineer</strong><span>Sungrow Americas</span></div></li>
@@ -103,20 +103,35 @@
           </ol>
         </div>
         <div class="credentials">
-          <h3>Education & certifications</h3>
-          <p class="education-line"><strong>B.S. in Management Information Systems</strong><span>California State University, Long Beach · May 2026</span></p>
+          <h3>Education & Certifications</h3>
+          <p class="education-line"><strong>Bachelor of Science in Management Information Systems</strong><span>California State University, Long Beach · May 2026</span></p>
           <div class="cert-pills" aria-label="Certifications">
             <span>GIAC GDSA</span><span>CompTIA CySA+</span><span>CompTIA Security+</span><span>ISC2 CC</span><span>Microsoft AZ-900</span>
           </div>
-          <h4 class="training-heading">Completed SANS training</h4>
-          <ul class="training-list">
-            <li><a href="https://www.sans.org/cyber-security-courses/hacker-techniques-incident-handling" target="_blank" rel="noopener noreferrer">SEC504 — Hacker Tools, Techniques, and Incident Handling ↗</a></li>
-            <li><a href="https://www.sans.org/cyber-security-courses/defensible-security-architecture-and-engineering" target="_blank" rel="noopener noreferrer">SEC530 — Defensible Security Architecture and Engineering ↗</a></li>
-          </ul>
+          <div class="training-section">
+            <div class="training-head">
+              <h4>Completed SANS Training</h4>
+              <p>Hands-on, six-day courses focused on security operations and engineering.</p>
+            </div>
+            <div class="training-grid">
+              <a class="training-card" href="https://www.sans.org/cyber-security-courses/hacker-techniques-incident-handling" target="_blank" rel="noopener noreferrer" aria-label="View SANS SEC504 course details">
+                <span class="training-card-top"><span class="course-code">SEC504</span><span class="course-arrow" aria-hidden="true">↗</span></span>
+                <strong>Hacker Tools, Techniques, and Incident Handling</strong>
+                <span class="course-description">Explores attacker techniques and the incident-handling process. Relevant to investigating alerts, understanding attack paths, and responding to threats.</span>
+                <span class="course-link">View SANS course</span>
+              </a>
+              <a class="training-card" href="https://www.sans.org/cyber-security-courses/defensible-security-architecture-and-engineering" target="_blank" rel="noopener noreferrer" aria-label="View SANS SEC530 course details">
+                <span class="training-card-top"><span class="course-code">SEC530</span><span class="course-arrow" aria-hidden="true">↗</span></span>
+                <strong>Defensible Security Architecture and Engineering</strong>
+                <span class="course-description">Covers security architecture, network defense, and Zero Trust principles. Relevant to designing resilient environments and improving visibility and detection.</span>
+                <span class="course-link">View SANS course</span>
+              </a>
+            </div>
+          </div>
         </div>
       </section>
       <section id="projects" aria-labelledby="projects-heading">
-        <div class="section-head"><h2 id="projects-heading">Selected work</h2><span class="section-note">Projects and experiments</span></div>
+        <div class="section-head"><h2 id="projects-heading">Selected Work</h2><span class="section-note">Projects and experiments</span></div>
         <article class="project-card">
           <div>
             <span class="status">Active project</span>
@@ -130,7 +145,7 @@
         </article>
       </section>
       <section id="writing" aria-labelledby="writing-heading">
-        <div class="section-head"><h2 id="writing-heading">Writing & notes</h2><span class="section-note">Technical notes as I learn</span></div>
+        <div class="section-head"><h2 id="writing-heading">Writing & Notes</h2><span class="section-note">Technical notes as I learn</span></div>
         <a class="writing-item" href="https://github.com/caberm/homelab-public/blob/main/updates/2026-11-foundation-status.md" target="_blank" rel="noopener noreferrer">
           <div><h3>Building my security engineering home lab</h3><p>November 2026 · First milestone: network segmentation, Proxmox, and Wazuh</p></div><span class="arrow" aria-hidden="true">↗</span>
         </a>
