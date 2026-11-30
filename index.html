@@ -48,7 +48,7 @@
     .about-grid{display:grid;grid-template-columns:1.4fr .85fr;gap:80px}
     .copy{color:#3b4d65;max-width:650px}.copy p:last-child{margin-bottom:0}
     .details{border-left:1px solid var(--line);padding-left:28px}
-    .timeline{margin-top:38px;border-top:1px solid var(--line);padding-top:34px}.timeline h3,.credentials h3{font-size:1.12rem;letter-spacing:-.02em;margin:0 0 20px}.role{display:grid;grid-template-columns:170px 1fr;gap:30px;padding:21px 0;border-top:1px solid var(--line)}.role time,.role .when{color:var(--muted);font-size:.88rem}.role h4{margin:0 0 2px;font-size:1.05rem}.role .org{color:#40536c;font-size:.91rem;margin:0 0 8px}.role p:last-child{color:#425670;margin-bottom:0;font-size:.91rem}.credentials{margin-top:32px;border-top:1px solid var(--line);padding-top:27px}.credential-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.credential{border:1px solid var(--line);border-radius:8px;padding:16px 18px}.credential strong{display:block;font-size:.93rem}.credential span{display:block;color:var(--muted);font-size:.81rem}.details dt{font-size:.76rem;color:var(--muted);letter-spacing:.13em;margin-bottom:5px}
+    .timeline{margin-top:38px;border-top:1px solid var(--line);padding-top:34px}.timeline h3,.credentials h3,.training-section h3{font-size:1.12rem;letter-spacing:-.02em;margin:0 0 20px}.role{display:grid;grid-template-columns:170px 1fr;gap:30px;padding:21px 0;border-top:1px solid var(--line)}.role time,.role .when{color:var(--muted);font-size:.88rem}.role h4{margin:0 0 2px;font-size:1.05rem}.role .org{color:#40536c;font-size:.91rem;margin:0 0 8px}.role p:last-child{color:#425670;margin-bottom:0;font-size:.91rem}.credentials{margin-top:32px;border-top:1px solid var(--line);padding-top:27px}.credential-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.credential{border:1px solid var(--line);border-radius:8px;padding:16px 18px}.credential strong{display:block;font-size:.93rem}.credential span{display:block;color:var(--muted);font-size:.81rem}.details dt{font-size:.76rem;color:var(--muted);letter-spacing:.13em;margin-bottom:5px}
     .details dd{margin:0 0 24px;font-weight:550}.details dd:last-child{margin-bottom:0}
     .project-card{display:grid;grid-template-columns:1.3fr .7fr;gap:42px;align-items:start;background:linear-gradient(135deg,#edf4fb,#ffffff);padding:36px;border:1px solid #c9d9e9;border-radius:14px}
     .status{display:inline-flex;align-items:center;gap:8px;color:#215e50;font-size:.77rem;font-weight:650;letter-spacing:.06em;text-transform:uppercase;margin-bottom:17px}
@@ -68,8 +68,12 @@
     .site-note{max-width:57ch;margin:6px 0 0}
     .foot-links{display:flex;gap:24px;flex-wrap:wrap}
     @media(max-width:690px){.role,.credential-grid{grid-template-columns:1fr}.role{gap:7px}.wrap{width:min(calc(100% - 36px),var(--max))}.nav{min-height:72px;align-items:flex-start;padding:23px 0;flex-direction:column;gap:14px}nav{gap:23px;flex-wrap:wrap}.hero-band::before{inset-inline-start:0;opacity:.55}.hero{padding:75px 0 77px}section{padding:57px 0}.about-grid,.project-card{grid-template-columns:1fr;gap:25px}.details{border-left:0;border-top:1px solid var(--line);padding:22px 0 0}.project-card{padding:25px}.tags{padding:0}.section-head{display:block}.section-note{display:block;margin-top:8px}.foot{align-items:flex-start;flex-direction:column}}
-    .training-section{margin-top:34px;padding-top:29px;border-top:1px solid var(--line)}.training-head h4{font-size:1.05rem;margin:0 0 4px;letter-spacing:-.02em}.training-head p{color:var(--muted);font-size:.9rem;margin:0 0 19px}.training-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.training-card{display:flex;flex-direction:column;gap:12px;border:1px solid #c9d9e9;border-radius:11px;background:linear-gradient(155deg,#f0f5fa,#ffffff);padding:22px;min-height:245px;transition:border-color .2s,transform .2s,background .2s}.training-card:hover{border-color:#28578d;background:#e6effa;transform:translateY(-2px)}.training-card-top{display:flex;justify-content:space-between;align-items:center}.course-code{font-size:.77rem;font-weight:800;color:#28578d;letter-spacing:.11em}.course-arrow{color:#28578d;font-size:1.1rem}.training-card strong{font-size:1rem;line-height:1.4;letter-spacing:-.01em}.course-description{font-size:.88rem;line-height:1.6;color:#435671;flex:1}.course-link{font-size:.83rem;font-weight:700;color:#28578d}.training-card:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
-    .career-list{list-style:none;padding:0;margin:0 0 0 6px;border-left:1px solid #b6c9de}.career-list li{position:relative;display:grid;grid-template-columns:172px 1fr;gap:20px;padding:0 0 27px 25px}.career-list li:last-child{padding-bottom:0}.career-list li:before{content:"";position:absolute;left:-5px;top:8px;width:9px;height:9px;border-radius:50%;background:#527bad;box-shadow:0 0 0 4px var(--bg)}.career-list .period{color:var(--muted);font-size:.84rem;white-space:nowrap}.career-list strong,.career-list div span{display:block}.career-list strong{font-size:.96rem;font-weight:650;line-height:1.4}.career-list div span{color:#344961;font-size:.9rem;margin-top:4px}.career-list div small{display:block;margin-top:5px;color:#516078;font-size:.81rem;line-height:1.5}.education-line{margin:0 0 22px}.education-line strong,.education-line span{display:block}.education-line span{color:var(--muted);font-size:.91rem}.cert-pills{display:flex;flex-wrap:wrap;gap:10px}.cert-pills span{border:1px solid #cedbea;border-radius:6px;padding:8px 12px;font-size:.87rem;color:#334a67}
+    .training-section{margin-top:34px;padding-top:29px;border-top:1px solid var(--line)}.training-head h3{margin-bottom:4px}.training-head p{color:var(--muted);font-size:.9rem;margin:0 0 19px}.training-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.training-card{display:flex;flex-direction:column;gap:12px;border:1px solid #c9d9e9;border-radius:11px;background:linear-gradient(155deg,#f0f5fa,#ffffff);padding:22px;min-height:245px;transition:border-color .2s,transform .2s,background .2s}.training-card:hover{border-color:#28578d;background:#e6effa;transform:translateY(-2px)}.training-card-top{display:flex;justify-content:space-between;align-items:center}.course-code{font-size:.77rem;font-weight:800;color:#28578d;letter-spacing:.11em}.course-arrow{color:#28578d;font-size:1.1rem}.training-card strong{font-size:1rem;line-height:1.4;letter-spacing:-.01em}.course-description{font-size:.88rem;line-height:1.6;color:#435671;flex:1}.course-link{font-size:.83rem;font-weight:700;color:#28578d}.training-card:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+    .career-list{list-style:none;padding:0;margin:0 0 0 6px;border-left:1px solid #b6c9de}.career-list li{position:relative;display:grid;grid-template-columns:172px 1fr;gap:20px;padding:0 0 27px 25px}.career-list li:last-child{padding-bottom:0}.career-list li:before{content:"";position:absolute;left:-5px;top:8px;width:9px;height:9px;border-radius:50%;background:#527bad;box-shadow:0 0 0 4px var(--bg)}.career-list .period{color:var(--muted);font-size:.84rem;white-space:nowrap}.career-list .employer-name{margin:0 0 2px;color:var(--blue);font-family:var(--heading-font);font-size:1.3rem;line-height:1.25;letter-spacing:-.02em}
+    .career-list .career-role{margin:0 0 2px;font-size:.96rem;font-weight:650;line-height:1.45}
+    .career-list .industry{margin:0;color:var(--muted);font-size:.83rem}
+    .career-list .role-summary{max-width:66ch;margin:6px 0 0;color:#3b4d65;font-size:.91rem;line-height:1.55}
+    .education-line{margin:0}.education-line strong,.education-line span{display:block}.education-line span{color:var(--muted);font-size:.91rem}.cert-pills{display:flex;flex-wrap:wrap;gap:10px}.cert-pills span{border:1px solid #cedbea;border-radius:6px;padding:8px 12px;font-size:.87rem;color:#334a67}
     @media(max-width:690px){.training-grid{grid-template-columns:1fr}.training-card{min-height:0}.career-list li{grid-template-columns:1fr;gap:2px;padding-bottom:23px}.career-list .period{white-space:normal}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.training-card{transition:none}.training-card:hover{transform:none}}
     
@@ -128,44 +132,87 @@
             <p>What drew me to building a home lab was the chance to work with real telemetry and integrations, then see what happens when I simulate an attack in an environment I control. I get to work through the whole problem, from figuring out what I can see and what data I’m missing to building and testing a detection, watching it fire, and investigating and responding to the alert. I’m also interested in where AI can make that process better, especially during triage and investigation.</p>
           </div>
           <dl class="details">
-            <dt>Interests</dt><dd>Detection Engineering · Security Automation · Cloud Security</dd>
+            <dt>Interests</dt><dd>Incident Response · Detection Engineering · Security Automation · Cloud Security · AI · Virtualization (Proxmox)</dd>
           </dl>
         </div>
         <div class="timeline">
           <h3>Career Timeline</h3>
           <ol class="career-list">
-            <li><span class="period">Oct 2026 — Present</span><div><strong>Security Analyst, Cybersecurity Operations</strong><span class="org-name">Skechers</span><small>Global Comfort Technology Brand · Incident response and threat detection</small></div></li>
-            <li><span class="period">Feb 2025 — Oct 2026</span><div><strong>Security Operations Engineer</strong><span class="org-name">Sungrow Americas</span><small>Global Renewable Energy Manufacturer · SIEM engineering, security operations, and automation</small></div></li>
-            <li><span class="period">Aug 2024 — Feb 2025</span><div><strong>IT Security Analyst</strong><span class="org-name">Sungrow Americas</span><small>Global Renewable Energy Manufacturer · Security monitoring and infrastructure</small></div></li>
-            <li><span class="period">Jun 2024 — Aug 2024</span><div><strong>Information Security Intern</strong><span class="org-name">First American</span><small>Financial and Title Services · Security operations and threat analysis</small></div></li>
-            <li><span class="period">May 2023 — Apr 2024</span><div><strong>Cybersecurity Intern</strong><span class="org-name">Attack Research</span><small>Security Consulting · Assessment and testing</small></div></li>
+            <li>
+              <span class="period">Oct 2026 — Present</span>
+              <div>
+                <h4 class="employer-name">Skechers</h4>
+                <p class="career-role">Security Analyst, Cybersecurity Operations</p>
+                <p class="industry">Global Comfort Technology Brand</p>
+                <p class="role-summary">I investigate alerts, respond to incidents, and help improve threat detection for a global SOC.</p>
+              </div>
+            </li>
+            <li>
+              <span class="period">Feb 2025 — Oct 2026</span>
+              <div>
+                <h4 class="employer-name">Sungrow Americas</h4>
+                <p class="career-role">Security Operations Engineer</p>
+                <p class="industry">Global Renewable Energy Manufacturer</p>
+                <p class="role-summary">I integrated new log sources into the SIEM, led incident investigations, and automated parts of alert enrichment.</p>
+              </div>
+            </li>
+            <li>
+              <span class="period">Aug 2024 — Feb 2025</span>
+              <div>
+                <h4 class="employer-name">Sungrow Americas</h4>
+                <p class="career-role">IT Security Analyst</p>
+                <p class="industry">Global Renewable Energy Manufacturer</p>
+                <p class="role-summary">I monitored security alerts and helped maintain endpoint and identity security tools.</p>
+              </div>
+            </li>
+            <li>
+              <span class="period">Jun 2024 — Aug 2024</span>
+              <div>
+                <h4 class="employer-name">First American</h4>
+                <p class="career-role">Information Security Intern</p>
+                <p class="industry">Financial and Title Services</p>
+                <p class="role-summary">I triaged security alerts, investigated suspicious sign-ins, and tuned detections to reduce false positives.</p>
+              </div>
+            </li>
+            <li>
+              <span class="period">May 2023 — Apr 2024</span>
+              <div>
+                <h4 class="employer-name">Attack Research</h4>
+                <p class="career-role">Cybersecurity Intern</p>
+                <p class="industry">Security Consulting</p>
+                <p class="role-summary">I helped assess web applications and wireless networks and documented findings for clients.</p>
+              </div>
+            </li>
           </ol>
         </div>
-        <div class="credentials">
-          <h3>Education & Certifications</h3>
+        <div class="credentials" aria-labelledby="education-heading" role="group">
+          <h3 id="education-heading">Education</h3>
           <p class="education-line"><strong>Bachelor of Science in Management Information Systems</strong><span class="org-name">California State University, Long Beach · May 2026</span></p>
-          <div class="cert-pills" aria-label="Certifications">
+        </div>
+        <div class="credentials" aria-labelledby="certifications-heading" role="group">
+          <h3 id="certifications-heading">Certifications</h3>
+          <div class="cert-pills">
             <span>GIAC GDSA</span><span>CompTIA CySA+</span><span>CompTIA Security+</span><span>ISC2 CC</span><span>Microsoft AZ-900</span>
           </div>
-          <div class="training-section">
-            <div class="training-head">
-              <h4>Completed SANS Training</h4>
-              <p>Hands-on, six-day courses focused on security operations and engineering.</p>
-            </div>
-            <div class="training-grid">
-              <a class="training-card" href="https://www.sans.org/cyber-security-courses/hacker-techniques-incident-handling" target="_blank" rel="noopener noreferrer" aria-label="View SANS SEC504 course details">
-                <span class="training-card-top"><span class="course-code">SEC504</span><span class="course-arrow" aria-hidden="true">↗</span></span>
-                <strong>Hacker Tools, Techniques, and Incident Handling</strong>
-                <span class="course-description">Explores attacker techniques and the incident-handling process. Relevant to investigating alerts, understanding attack paths, and responding to threats.</span>
-                <span class="course-link">View SANS Course</span>
-              </a>
-              <a class="training-card" href="https://www.sans.org/cyber-security-courses/defensible-security-architecture-and-engineering" target="_blank" rel="noopener noreferrer" aria-label="View SANS SEC530 course details">
-                <span class="training-card-top"><span class="course-code">SEC530</span><span class="course-arrow" aria-hidden="true">↗</span></span>
-                <strong>Defensible Security Architecture and Engineering</strong>
-                <span class="course-description">Covers security architecture, network defense, and Zero Trust principles. Relevant to designing resilient environments and improving visibility and detection.</span>
-                <span class="course-link">View SANS Course</span>
-              </a>
-            </div>
+        </div>
+        <div class="training-section" aria-labelledby="training-heading" role="group">
+          <div class="training-head">
+            <h3 id="training-heading">Completed SANS Training</h3>
+            <p>Hands-on, six-day courses focused on security operations and engineering.</p>
+          </div>
+          <div class="training-grid">
+            <a class="training-card" href="https://www.sans.org/cyber-security-courses/hacker-techniques-incident-handling" target="_blank" rel="noopener noreferrer" aria-label="View SANS SEC504 course details">
+              <span class="training-card-top"><span class="course-code">SEC504</span><span class="course-arrow" aria-hidden="true">↗</span></span>
+              <strong>Hacker Tools, Techniques, and Incident Handling</strong>
+              <span class="course-description">Explores attacker techniques and the incident-handling process. Relevant to investigating alerts, understanding attack paths, and responding to threats.</span>
+              <span class="course-link">View SANS Course</span>
+            </a>
+            <a class="training-card" href="https://www.sans.org/cyber-security-courses/defensible-security-architecture-and-engineering" target="_blank" rel="noopener noreferrer" aria-label="View SANS SEC530 course details">
+              <span class="training-card-top"><span class="course-code">SEC530</span><span class="course-arrow" aria-hidden="true">↗</span></span>
+              <strong>Defensible Security Architecture and Engineering</strong>
+              <span class="course-description">Covers security architecture, network defense, and Zero Trust principles. Relevant to designing resilient environments and improving visibility and detection.</span>
+              <span class="course-link">View SANS Course</span>
+            </a>
           </div>
         </div>
       </section>
@@ -180,7 +227,7 @@
       </section>
     </div>
   </main>
-  <footer class="wrap foot"><div><span>© <span id="year">2026</span> Christian Bermudez</span><p class="site-note">This is my independent portfolio. The views and projects here are my own. Employers, schools, and training providers are mentioned for background only and do not sponsor or endorse this site.</p></div><div class="foot-links"><a href="https://github.com/caberm" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/christianberm/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></footer>
+  <footer class="wrap foot"><div><span>© <span id="year">2026</span> Christian Bermudez</span><p class="site-note">This is my independent portfolio. The views and projects here are my own.</p></div><div class="foot-links"><a href="https://github.com/caberm" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/christianberm/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></footer>
 
 </body>
 </html>
