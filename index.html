@@ -56,6 +56,11 @@
     .career-list{list-style:none;padding:0;margin:0 0 0 6px;border-left:1px solid #41536a}.career-list li{position:relative;display:grid;grid-template-columns:172px 1fr;gap:20px;padding:0 0 27px 25px}.career-list li:last-child{padding-bottom:0}.career-list li:before{content:"";position:absolute;left:-5px;top:8px;width:9px;height:9px;border-radius:50%;background:#95bfff;box-shadow:0 0 0 4px var(--bg)}.career-list .period{color:var(--muted);font-size:.84rem;white-space:nowrap}.career-list strong,.career-list div span{display:block}.career-list strong{font-size:.96rem;font-weight:650;line-height:1.4}.career-list div span{color:#d0dbea;font-size:.9rem;margin-top:4px}.career-list div small{display:block;margin-top:5px;color:#94a7be;font-size:.81rem;line-height:1.5}.education-line{margin:0 0 22px}.education-line strong,.education-line span{display:block}.education-line span{color:var(--muted);font-size:.91rem}.cert-pills{display:flex;flex-wrap:wrap;gap:10px}.cert-pills span{border:1px solid #354459;border-radius:6px;padding:8px 12px;font-size:.87rem;color:#d0deef}
     @media(max-width:690px){.training-grid{grid-template-columns:1fr}.training-card{min-height:0}.career-list li{grid-template-columns:1fr;gap:2px;padding-bottom:23px}.career-list .period{white-space:normal}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.training-card{transition:none}.training-card:hover{transform:none}}
+    .career-list .org-name,.education-line .org-name,.training-head .org-name{display:flex;align-items:center;gap:10px}
+    .education-line .org-name{margin-top:6px}
+    .training-head .org-name{margin-bottom:8px}
+    .org-logo{display:block;flex:none;width:88px;height:34px;padding:5px 7px;object-fit:contain;background:#151b24;border-radius:5px}
+    .org-logo-light{background:#f4f6fa}
   </style>
 </head>
 <body>
@@ -112,22 +117,22 @@
         <div class="timeline">
           <h3>Career Timeline</h3>
           <ol class="career-list">
-            <li><span class="period">Oct 2026 — Present</span><div><strong>Security Analyst, Cybersecurity Operations</strong><span>Skechers</span><small>Global Comfort Technology Brand · Incident response and threat detection</small></div></li>
-            <li><span class="period">Feb 2025 — Oct 2026</span><div><strong>Security Operations Engineer</strong><span>Sungrow Americas</span><small>Global Renewable Energy Manufacturer · SIEM engineering, security operations, and automation</small></div></li>
-            <li><span class="period">Aug 2024 — Feb 2025</span><div><strong>IT Security Analyst</strong><span>Sungrow Americas</span><small>Global Renewable Energy Manufacturer · Security monitoring and infrastructure</small></div></li>
-            <li><span class="period">Jun 2024 — Aug 2024</span><div><strong>Information Security Intern</strong><span>First American</span><small>Financial and Title Services · Security operations and threat analysis</small></div></li>
-            <li><span class="period">May 2023 — Apr 2024</span><div><strong>Cybersecurity Intern</strong><span>Attack Research</span><small>Security Consulting · Assessment and testing</small></div></li>
+            <li><span class="period">Oct 2026 — Present</span><div><strong>Security Analyst, Cybersecurity Operations</strong><span class="org-name"><img class="org-logo org-logo-light" src="assets/logos/skechers.png" alt="" width="88" height="34" loading="lazy" decoding="async">Skechers</span><small>Global Comfort Technology Brand · Incident response and threat detection</small></div></li>
+            <li><span class="period">Feb 2025 — Oct 2026</span><div><strong>Security Operations Engineer</strong><span class="org-name"><img class="org-logo" src="assets/logos/sungrow.svg" alt="" width="88" height="34" loading="lazy" decoding="async">Sungrow Americas</span><small>Global Renewable Energy Manufacturer · SIEM engineering, security operations, and automation</small></div></li>
+            <li><span class="period">Aug 2024 — Feb 2025</span><div><strong>IT Security Analyst</strong><span class="org-name"><img class="org-logo" src="assets/logos/sungrow.svg" alt="" width="88" height="34" loading="lazy" decoding="async">Sungrow Americas</span><small>Global Renewable Energy Manufacturer · Security monitoring and infrastructure</small></div></li>
+            <li><span class="period">Jun 2024 — Aug 2024</span><div><strong>Information Security Intern</strong><span class="org-name"><img class="org-logo org-logo-light" src="assets/logos/first-american.png" alt="" width="88" height="34" loading="lazy" decoding="async">First American</span><small>Financial and Title Services · Security operations and threat analysis</small></div></li>
+            <li><span class="period">May 2023 — Apr 2024</span><div><strong>Cybersecurity Intern</strong><span class="org-name"><img class="org-logo" src="assets/logos/attack-research.png" alt="" width="88" height="34" loading="lazy" decoding="async">Attack Research</span><small>Security Consulting · Assessment and testing</small></div></li>
           </ol>
         </div>
         <div class="credentials">
           <h3>Education & Certifications</h3>
-          <p class="education-line"><strong>Bachelor of Science in Management Information Systems</strong><span>California State University, Long Beach · May 2026</span></p>
+          <p class="education-line"><strong>Bachelor of Science in Management Information Systems</strong><span class="org-name"><img class="org-logo org-logo-light" src="assets/logos/csulb.png" alt="" width="88" height="34" loading="lazy" decoding="async">California State University, Long Beach · May 2026</span></p>
           <div class="cert-pills" aria-label="Certifications">
             <span>GIAC GDSA</span><span>CompTIA CySA+</span><span>CompTIA Security+</span><span>ISC2 CC</span><span>Microsoft AZ-900</span>
           </div>
           <div class="training-section">
             <div class="training-head">
-              <h4>Completed SANS Training</h4>
+              <h4 class="org-name"><img class="org-logo org-logo-light" src="assets/logos/sans.png" alt="" width="88" height="34" loading="lazy" decoding="async">Completed SANS Training</h4>
               <p>Hands-on, six-day courses focused on security operations and engineering.</p>
             </div>
             <div class="training-grid">
