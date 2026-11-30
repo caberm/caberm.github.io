@@ -51,6 +51,8 @@
     .foot{display:flex;justify-content:space-between;gap:20px;align-items:center;padding:45px 0;color:var(--muted);font-size:.86rem}
     .foot-links{display:flex;gap:24px}
     @media(max-width:690px){.role,.credential-grid{grid-template-columns:1fr}.role{gap:7px}.wrap{width:min(calc(100% - 36px),var(--max))}.nav{min-height:72px;align-items:flex-start;padding:23px 0;flex-direction:column;gap:14px}nav{gap:23px;flex-wrap:wrap}.hero{padding:75px 0 77px}section{padding:57px 0}.about-grid,.project-card{grid-template-columns:1fr;gap:25px}.details{border-left:0;border-top:1px solid var(--line);padding:22px 0 0}.project-card{padding:25px}.tags{padding:0}.section-head{display:block}.section-note{display:block;margin-top:8px}.foot{align-items:flex-start;flex-direction:column}}
+    .career-list{list-style:none;padding:0;margin:0 0 0 6px;border-left:1px solid #41536a}.career-list li{position:relative;display:grid;grid-template-columns:172px 1fr;gap:20px;padding:0 0 27px 25px}.career-list li:last-child{padding-bottom:0}.career-list li:before{content:"";position:absolute;left:-5px;top:8px;width:9px;height:9px;border-radius:50%;background:#95bfff;box-shadow:0 0 0 4px var(--bg)}.career-list .period{color:var(--muted);font-size:.84rem;white-space:nowrap}.career-list strong,.career-list div span{display:block}.career-list strong{font-size:.96rem;font-weight:650;line-height:1.4}.career-list div span{color:#adbdd1;font-size:.88rem;margin-top:4px}.education-line{margin:0 0 22px}.education-line strong,.education-line span{display:block}.education-line span{color:var(--muted);font-size:.91rem}.cert-pills{display:flex;flex-wrap:wrap;gap:10px}.cert-pills span{border:1px solid #354459;border-radius:6px;padding:8px 12px;font-size:.87rem;color:#d0deef}
+    @media(max-width:690px){.career-list li{grid-template-columns:1fr;gap:2px;padding-bottom:23px}.career-list .period{white-space:normal}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
   </style>
 </head>
@@ -81,37 +83,29 @@
         <div class="section-head"><h2 id="about-heading">About me</h2></div>
         <div class="about-grid">
           <div class="copy">
-            <p>I work in cybersecurity operations, with a background in incident response, SIEM engineering, and building security programs. I'm drawn to the engineering side of the work: improving the systems behind detection and response, and understanding how they behave when something goes wrong.</p>
-            <p>Outside of work, I'm building a home lab to get deeper into detection engineering, automation, and hybrid-cloud infrastructure. I share projects and write-ups here as I test and learn.</p>
+            <p>I work in cybersecurity operations, with experience across incident response, SIEM engineering, and security infrastructure. I enjoy solving problems, improving detection and response, and understanding how systems fit together.</p>
+            <p>Outside of work, I build hands-on projects to develop my engineering skills. Right now, that means a home lab focused on detection engineering, automation, and hybrid-cloud security.</p>
           </div>
           <dl class="details">
             <dt>Based in</dt><dd>Southern California</dd>
-            <dt>Focus</dt><dd>Security operations · Detection engineering · Automation</dd>
-            <dt>Education</dt><dd>B.S., Management Information Systems<br>California State University, Long Beach · 2026</dd>
+            <dt>Interests</dt><dd>Detection engineering · Security automation · Cloud security</dd>
           </dl>
         </div>
         <div class="timeline">
-          <h3>Experience</h3>
-          <div class="role">
-            <time datetime="2026-10">Oct 2026 — Present</time>
-            <div><h4>Security Analyst · Cybersecurity Operations</h4><p class="org">Skechers</p><p>Work in a global security operations environment, investigating escalated alerts, supporting incident response, and helping improve security workflows and detection coverage.</p></div>
-          </div>
-          <div class="role">
-            <time datetime="2025-02">Feb 2025 — Oct 2026</time>
-            <div><h4>Security Operations Engineer</h4><p class="org">Sungrow Americas</p><p>Worked across SIEM integrations, incident response, vulnerability management, endpoint security, and identity projects. My time there included earlier analyst and internship responsibilities as I grew into an engineering role.</p></div>
-          </div>
-          <div class="role">
-            <span class="when">Earlier experience</span>
-            <div><h4>Information Security Operations Intern</h4><p class="org">First American</p><p>Supported security alert triage, threat hunting, and detection tuning while learning the fundamentals of enterprise security operations.</p></div>
-          </div>
+          <h3>Career timeline</h3>
+          <ol class="career-list">
+            <li><span class="period">Oct 2026 — Present</span><div><strong>Security Analyst, Cybersecurity Operations</strong><span>Skechers</span></div></li>
+            <li><span class="period">Feb 2025 — Oct 2026</span><div><strong>Security Operations Engineer</strong><span>Sungrow Americas</span></div></li>
+            <li><span class="period">Aug 2024 — Feb 2025</span><div><strong>IT Security Analyst</strong><span>Sungrow Americas</span></div></li>
+            <li><span class="period">Jun 2024 — Aug 2024</span><div><strong>Information Security Intern</strong><span>First American</span></div></li>
+            <li><span class="period">May 2023 — Apr 2024</span><div><strong>Cybersecurity Intern</strong><span>Attack Research</span></div></li>
+          </ol>
         </div>
         <div class="credentials">
           <h3>Education & certifications</h3>
-          <div class="credential-grid">
-            <div class="credential"><strong>B.S. — Management Information Systems</strong><span>California State University, Long Beach · 2026</span></div>
-            <div class="credential"><strong>CompTIA Security+</strong><span>Certification</span></div>
-            <div class="credential"><strong>Microsoft Azure Fundamentals (AZ-900)</strong><span>Certification</span></div>
-            <div class="credential"><strong>SANS SEC530</strong><span>Completed SANS training</span></div>
+          <p class="education-line"><strong>B.S. in Management Information Systems</strong><span>California State University, Long Beach · May 2026</span></p>
+          <div class="cert-pills" aria-label="Certifications">
+            <span>GIAC GDSA</span><span>CompTIA CySA+</span><span>CompTIA Security+</span><span>ISC2 CC</span><span>Microsoft AZ-900</span>
           </div>
         </div>
       </section>
