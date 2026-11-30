@@ -9,9 +9,8 @@
   <meta name="description" content="Christian Bermudez — cybersecurity operations, security engineering, projects, and technical writing.">
   <title>Christian Bermudez | Cybersecurity</title>
   <style>
-    :root{color-scheme:light;--bg:#f8fafc;--surface:#ffffff;--line:#d7e0eb;--text:#16263b;--muted:#516078;--blue:#28578d;--max:1024px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.68 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-    body:before{content:"";position:absolute;inset:0 0 auto;height:500px;z-index:-1;background:radial-gradient(ellipse at 76% 0,rgba(110,159,216,.09),transparent 62%);pointer-events:none}
+    :root{color-scheme:light;--bg:#f8fafc;--surface:#ffffff;--line:#d7e0eb;--text:#16263b;--muted:#516078;--blue:#28578d;--max:1024px;--heading-font:Georgia,"Times New Roman",serif;--body-font:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.68 var(--body-font)}
     a{color:inherit;text-decoration:none}a:hover{color:var(--blue)}a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:5px;border-radius:3px}
     .wrap{width:min(calc(100% - 48px),var(--max));margin-inline:auto}
     header{border-bottom:1px solid var(--line)}
@@ -19,10 +18,24 @@
     .mark{font-size:1.13rem;font-weight:800;letter-spacing:-.045em}
     .mark span{color:var(--blue)}
     nav{display:flex;gap:24px;align-items:center;flex-wrap:wrap}nav a{font-size:.91rem;color:var(--muted);font-weight:550}
+    .hero-band{position:relative;isolation:isolate;background:radial-gradient(ellipse at 85% 10%,rgba(110,159,216,.13),transparent 67%)}
+    .hero-band::before{
+      content:"";
+      position:absolute;
+      z-index:-1;
+      inset:0 0 0 28%;
+      pointer-events:none;
+      background-image:radial-gradient(circle,rgba(40,87,141,.22) 1px,transparent 1.5px);
+      background-size:19px 19px;
+      mask-image:radial-gradient(ellipse 76% 78% at 78% 35%,#000,transparent 78%);
+    }
     .hero{padding:114px 0 112px;max-width:790px}
+    .hero-name{color:var(--blue)}
     .eyebrow{color:var(--blue);font-weight:700;text-transform:uppercase;font-size:.74rem;letter-spacing:.2em;margin:0 0 18px}
     h1,h2,h3,p{margin-top:0}
-    h1{font-size:clamp(2.9rem,6.4vw,5.25rem);line-height:1.09;letter-spacing:-.06em;margin-bottom:24px}
+    h1,h2{font-family:var(--heading-font);font-weight:700}
+    h3,h4{font-family:var(--body-font)}
+    h1{font-size:clamp(2.5rem,6.4vw,5.25rem);line-height:1.07;letter-spacing:-.045em;margin-bottom:24px;text-wrap:balance}
     .hero-lead{max-width:700px;color:#3b4d65;font-size:clamp(1.12rem,2.2vw,1.37rem);line-height:1.65}
     .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:31px}
     .btn{display:inline-flex;align-items:center;gap:11px;padding:12px 19px;border:1px solid var(--line);border-radius:8px;font-size:.93rem;font-weight:650;transition:background .2s,border-color .2s}
@@ -30,7 +43,7 @@
     .btn.secondary{color:#24436b}.btn.secondary:hover{background:var(--surface);border-color:#879ab2}
     section{padding:77px 0;border-top:1px solid var(--line);scroll-margin-top:25px}
     .section-head{display:flex;justify-content:space-between;align-items:baseline;gap:24px;margin-bottom:34px}
-    .section-head h2{font-size:2rem;letter-spacing:-.04em;line-height:1.2;margin-bottom:0}
+    .section-head h2{font-size:2rem;letter-spacing:-.03em;line-height:1.2;margin-bottom:0}
     .section-note{font-size:.88rem;color:var(--muted)}
     .about-grid{display:grid;grid-template-columns:1.4fr .85fr;gap:80px}
     .copy{color:#3b4d65;max-width:650px}.copy p:last-child{margin-bottom:0}
@@ -54,7 +67,7 @@
     .foot{display:flex;justify-content:space-between;gap:20px;align-items:center;padding:45px 0;color:var(--muted);font-size:.86rem}
     .site-note{max-width:57ch;margin:6px 0 0}
     .foot-links{display:flex;gap:24px;flex-wrap:wrap}
-    @media(max-width:690px){.role,.credential-grid{grid-template-columns:1fr}.role{gap:7px}.wrap{width:min(calc(100% - 36px),var(--max))}.nav{min-height:72px;align-items:flex-start;padding:23px 0;flex-direction:column;gap:14px}nav{gap:23px;flex-wrap:wrap}.hero{padding:75px 0 77px}section{padding:57px 0}.about-grid,.project-card{grid-template-columns:1fr;gap:25px}.details{border-left:0;border-top:1px solid var(--line);padding:22px 0 0}.project-card{padding:25px}.tags{padding:0}.section-head{display:block}.section-note{display:block;margin-top:8px}.foot{align-items:flex-start;flex-direction:column}}
+    @media(max-width:690px){.role,.credential-grid{grid-template-columns:1fr}.role{gap:7px}.wrap{width:min(calc(100% - 36px),var(--max))}.nav{min-height:72px;align-items:flex-start;padding:23px 0;flex-direction:column;gap:14px}nav{gap:23px;flex-wrap:wrap}.hero-band::before{inset-inline-start:0;opacity:.55}.hero{padding:75px 0 77px}section{padding:57px 0}.about-grid,.project-card{grid-template-columns:1fr;gap:25px}.details{border-left:0;border-top:1px solid var(--line);padding:22px 0 0}.project-card{padding:25px}.tags{padding:0}.section-head{display:block}.section-note{display:block;margin-top:8px}.foot{align-items:flex-start;flex-direction:column}}
     .training-section{margin-top:34px;padding-top:29px;border-top:1px solid var(--line)}.training-head h4{font-size:1.05rem;margin:0 0 4px;letter-spacing:-.02em}.training-head p{color:var(--muted);font-size:.9rem;margin:0 0 19px}.training-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.training-card{display:flex;flex-direction:column;gap:12px;border:1px solid #c9d9e9;border-radius:11px;background:linear-gradient(155deg,#f0f5fa,#ffffff);padding:22px;min-height:245px;transition:border-color .2s,transform .2s,background .2s}.training-card:hover{border-color:#28578d;background:#e6effa;transform:translateY(-2px)}.training-card-top{display:flex;justify-content:space-between;align-items:center}.course-code{font-size:.77rem;font-weight:800;color:#28578d;letter-spacing:.11em}.course-arrow{color:#28578d;font-size:1.1rem}.training-card strong{font-size:1rem;line-height:1.4;letter-spacing:-.01em}.course-description{font-size:.88rem;line-height:1.6;color:#435671;flex:1}.course-link{font-size:.83rem;font-weight:700;color:#28578d}.training-card:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
     .career-list{list-style:none;padding:0;margin:0 0 0 6px;border-left:1px solid #b6c9de}.career-list li{position:relative;display:grid;grid-template-columns:172px 1fr;gap:20px;padding:0 0 27px 25px}.career-list li:last-child{padding-bottom:0}.career-list li:before{content:"";position:absolute;left:-5px;top:8px;width:9px;height:9px;border-radius:50%;background:#527bad;box-shadow:0 0 0 4px var(--bg)}.career-list .period{color:var(--muted);font-size:.84rem;white-space:nowrap}.career-list strong,.career-list div span{display:block}.career-list strong{font-size:.96rem;font-weight:650;line-height:1.4}.career-list div span{color:#344961;font-size:.9rem;margin-top:4px}.career-list div small{display:block;margin-top:5px;color:#516078;font-size:.81rem;line-height:1.5}.education-line{margin:0 0 22px}.education-line strong,.education-line span{display:block}.education-line span{color:var(--muted);font-size:.91rem}.cert-pills{display:flex;flex-wrap:wrap;gap:10px}.cert-pills span{border:1px solid #cedbea;border-radius:6px;padding:8px 12px;font-size:.87rem;color:#334a67}
     @media(max-width:690px){.training-grid{grid-template-columns:1fr}.training-card{min-height:0}.career-list li{grid-template-columns:1fr;gap:2px;padding-bottom:23px}.career-list .period{white-space:normal}}
@@ -76,16 +89,20 @@
     </div>
   </header>
   <main id="top">
-    <div class="wrap">
-      <div class="hero">
-        <p class="eyebrow">Cybersecurity Operations & Engineering</p>
-        <h1>Hi, I'm Christian Bermudez.</h1>
-        <p class="hero-lead">I work in cybersecurity operations and enjoy the engineering side of security—building systems, understanding how they behave, and finding better ways to detect and respond to threats.</p>
-        <div class="hero-actions">
-          <a class="btn primary" href="#projects">Explore My Work <span aria-hidden="true">↗</span></a>
-          <a class="btn secondary" href="https://github.com/caberm" target="_blank" rel="noopener noreferrer">GitHub Profile <span aria-hidden="true">↗</span></a>
+    <div class="hero-band">
+      <div class="wrap">
+        <div class="hero">
+          <p class="eyebrow">Cybersecurity Operations & Engineering</p>
+          <h1>Hi, I'm <span class="hero-name">Christian Bermudez</span>.</h1>
+          <p class="hero-lead">I work in cybersecurity operations and enjoy the engineering side of security—building systems, understanding how they behave, and finding better ways to detect and respond to threats.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#projects">Explore My Work <span aria-hidden="true">↗</span></a>
+            <a class="btn secondary" href="https://github.com/caberm" target="_blank" rel="noopener noreferrer">GitHub Profile <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
       </div>
+    </div>
+    <div class="wrap">
       <section id="projects" aria-labelledby="projects-heading">
         <div class="section-head"><h2 id="projects-heading">Selected Work</h2><span class="section-note">Projects and Experiments</span></div>
         <article class="project-card">
@@ -156,6 +173,9 @@
         <div class="section-head"><h2 id="writing-heading">Writing & Notes</h2><span class="section-note">Technical Notes as I Learn</span></div>
         <a class="writing-item" href="https://github.com/caberm/homelab-public/blob/main/updates/2026-11-foundation-status.md" target="_blank" rel="noopener noreferrer">
           <div><h3>Building My Security Engineering Home Lab</h3><p>November 2026 · First milestone: network segmentation, Proxmox, and Wazuh</p></div><span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="writing-item" href="https://github.com/caberm/homelab-public/blob/main/updates/2026-11-portfolio-setup.md" target="_blank" rel="noopener noreferrer">
+          <div><h3>Setting Up My Cybersecurity Portfolio</h3><p>November 2026 · GitHub Pages, custom DNS, and design notes</p></div><span class="arrow" aria-hidden="true">↗</span>
         </a>
       </section>
     </div>
