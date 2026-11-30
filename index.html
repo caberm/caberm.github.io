@@ -33,7 +33,7 @@
     .about-grid{display:grid;grid-template-columns:1.4fr .85fr;gap:80px}
     .copy{color:#c4cdd8;max-width:650px}.copy p:last-child{margin-bottom:0}
     .details{border-left:1px solid var(--line);padding-left:28px}
-    .details dt{font-size:.76rem;color:var(--muted);text-transform:uppercase;letter-spacing:.13em;margin-bottom:5px}
+    .timeline{margin-top:38px;border-top:1px solid var(--line);padding-top:34px}.timeline h3,.credentials h3{font-size:1.12rem;letter-spacing:-.02em;margin:0 0 20px}.role{display:grid;grid-template-columns:170px 1fr;gap:30px;padding:21px 0;border-top:1px solid rgba(255,255,255,.09)}.role time,.role .when{color:var(--muted);font-size:.88rem}.role h4{margin:0 0 2px;font-size:1.05rem}.role .org{color:#b6c4d5;font-size:.91rem;margin:0 0 8px}.role p:last-child{color:#b5c0ce;margin-bottom:0;font-size:.91rem}.credentials{margin-top:32px;border-top:1px solid var(--line);padding-top:27px}.credential-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.credential{border:1px solid var(--line);border-radius:8px;padding:16px 18px}.credential strong{display:block;font-size:.93rem}.credential span{display:block;color:var(--muted);font-size:.81rem}.details dt{font-size:.76rem;color:var(--muted);text-transform:uppercase;letter-spacing:.13em;margin-bottom:5px}
     .details dd{margin:0 0 24px;font-weight:550}.details dd:last-child{margin-bottom:0}
     .project-card{display:grid;grid-template-columns:1.3fr .7fr;gap:42px;align-items:start;background:linear-gradient(135deg,#192332,#151b24);padding:36px;border:1px solid #344152;border-radius:14px}
     .status{display:inline-flex;align-items:center;gap:8px;color:#c0d5f3;font-size:.77rem;font-weight:650;letter-spacing:.06em;text-transform:uppercase;margin-bottom:17px}
@@ -50,7 +50,7 @@
     .arrow{color:var(--blue);font-size:1.3rem}
     .foot{display:flex;justify-content:space-between;gap:20px;align-items:center;padding:45px 0;color:var(--muted);font-size:.86rem}
     .foot-links{display:flex;gap:24px}
-    @media(max-width:690px){.wrap{width:min(calc(100% - 36px),var(--max))}.nav{min-height:72px;align-items:flex-start;padding:23px 0;flex-direction:column;gap:14px}nav{gap:23px;flex-wrap:wrap}.hero{padding:75px 0 77px}section{padding:57px 0}.about-grid,.project-card{grid-template-columns:1fr;gap:25px}.details{border-left:0;border-top:1px solid var(--line);padding:22px 0 0}.project-card{padding:25px}.tags{padding:0}.section-head{display:block}.section-note{display:block;margin-top:8px}.foot{align-items:flex-start;flex-direction:column}}
+    @media(max-width:690px){.role,.credential-grid{grid-template-columns:1fr}.role{gap:7px}.wrap{width:min(calc(100% - 36px),var(--max))}.nav{min-height:72px;align-items:flex-start;padding:23px 0;flex-direction:column;gap:14px}nav{gap:23px;flex-wrap:wrap}.hero{padding:75px 0 77px}section{padding:57px 0}.about-grid,.project-card{grid-template-columns:1fr;gap:25px}.details{border-left:0;border-top:1px solid var(--line);padding:22px 0 0}.project-card{padding:25px}.tags{padding:0}.section-head{display:block}.section-note{display:block;margin-top:8px}.foot{align-items:flex-start;flex-direction:column}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
   </style>
 </head>
@@ -78,17 +78,41 @@
         </div>
       </div>
       <section id="about" aria-labelledby="about-heading">
-        <div class="section-head"><h2 id="about-heading">A little about me</h2></div>
+        <div class="section-head"><h2 id="about-heading">About me</h2></div>
         <div class="about-grid">
           <div class="copy">
-            <p>My experience spans security operations, incident response, SIEM engineering, and infrastructure projects. I like digging into difficult problems, whether that's tracking down a suspicious event, improving a logging pipeline, or figuring out why a system isn't behaving the way it should.</p>
-            <p>Outside of work, I build hands-on labs to keep learning. Right now I'm focused on detection engineering, security automation, local AI, and hybrid-cloud infrastructure. I use this space to share projects and lessons that might be useful to others.</p>
+            <p>I work in cybersecurity operations, with a background in incident response, SIEM engineering, and building security programs. I'm drawn to the engineering side of the work: improving the systems behind detection and response, and understanding how they behave when something goes wrong.</p>
+            <p>Outside of work, I'm building a home lab to get deeper into detection engineering, automation, and hybrid-cloud infrastructure. I share projects and write-ups here as I test and learn.</p>
           </div>
           <dl class="details">
-            <dt>Focus</dt><dd>Detection engineering · Security operations · Automation</dd>
-            <dt>Education</dt><dd>B.S., Management Information Systems<br>California State University, Long Beach</dd>
-            <dt>Certifications</dt><dd>CompTIA Security+ · Microsoft AZ-900</dd>
+            <dt>Based in</dt><dd>Southern California</dd>
+            <dt>Focus</dt><dd>Security operations · Detection engineering · Automation</dd>
+            <dt>Education</dt><dd>B.S., Management Information Systems<br>California State University, Long Beach · 2026</dd>
           </dl>
+        </div>
+        <div class="timeline">
+          <h3>Experience</h3>
+          <div class="role">
+            <time datetime="2026-10">Oct 2026 — Present</time>
+            <div><h4>Security Analyst · Cybersecurity Operations</h4><p class="org">Skechers</p><p>Work in a global security operations environment, investigating escalated alerts, supporting incident response, and helping improve security workflows and detection coverage.</p></div>
+          </div>
+          <div class="role">
+            <time datetime="2025-02">Feb 2025 — Oct 2026</time>
+            <div><h4>Security Operations Engineer</h4><p class="org">Sungrow Americas</p><p>Worked across SIEM integrations, incident response, vulnerability management, endpoint security, and identity projects. My time there included earlier analyst and internship responsibilities as I grew into an engineering role.</p></div>
+          </div>
+          <div class="role">
+            <span class="when">Earlier experience</span>
+            <div><h4>Information Security Operations Intern</h4><p class="org">First American</p><p>Supported security alert triage, threat hunting, and detection tuning while learning the fundamentals of enterprise security operations.</p></div>
+          </div>
+        </div>
+        <div class="credentials">
+          <h3>Education & certifications</h3>
+          <div class="credential-grid">
+            <div class="credential"><strong>B.S. — Management Information Systems</strong><span>California State University, Long Beach · 2026</span></div>
+            <div class="credential"><strong>CompTIA Security+</strong><span>Certification · Date to be confirmed</span></div>
+            <div class="credential"><strong>Microsoft Azure Fundamentals (AZ-900)</strong><span>Certification · Date to be confirmed</span></div>
+            <div class="credential"><strong>SANS SEC530</strong><span>Completed training · Certification status to be confirmed</span></div>
+          </div>
         </div>
       </section>
       <section id="projects" aria-labelledby="projects-heading">
